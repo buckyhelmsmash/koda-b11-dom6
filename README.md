@@ -1,7 +1,5 @@
 # Password Visibility Toggle
 
-A minimal, dependency-free password visibility toggle built with plain HTML, CSS, and JavaScript. Click the eye icon to reveal or hide the password.
-
 ![Demo](snapshot.gif)
 
 ## Overview
